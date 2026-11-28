@@ -1,10 +1,9 @@
 {
  "GymTracker315": {
-  "pushed_at": "2026-11-21T14:52:24Z",
+  "pushed_at": "2026-11-28T18:14:48Z",
   "stars": 0,
   "created": "2026-05-30T03:53:46Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -55,57 +54,57 @@
    3,
    22,
    15,
-   16
+   16,
+   29
   ],
   "changes": [
    {
-    "date": "2026-11-21T14:46:33Z",
-    "msg": "feats 586-587: voice volume, speed and pitch per coach; sound packs"
+    "date": "2026-11-28T18:03:38Z",
+    "msg": "feat 636: Reel, a moving camera for every exercise animation"
    },
    {
-    "date": "2026-11-21T14:06:20Z",
-    "msg": "feat 585: Home Arsenal \u2014 five 2-hour home plans (push, pull, lower, upper, full body)"
+    "date": "2026-11-28T16:40:14Z",
+    "msg": "feat 635: a shape keeps its name between frames, so every depth swap cross-fades"
    },
    {
-    "date": "2026-11-21T13:30:50Z",
-    "msg": "feat 584: one-limb versions fold under their exercise"
+    "date": "2026-11-28T11:02:56Z",
+    "msg": "feat 634: no shape changes places in one frame \u2014 overlapping parts cross-fade when they pass in depth"
    },
    {
-    "date": "2026-11-21T05:16:01Z",
-    "msg": "feats 582-583: the Iron Hexagon six-day split; the plan view lists exercises by the step they counted toward"
+    "date": "2026-11-28T06:39:41Z",
+    "msg": "feat 633: animation finishing pass \u2014 every loop closes, every ball exercise has its ball"
    },
    {
-    "date": "2026-11-21T04:41:32Z",
-    "msg": "feat 581: your own words for a coach line"
+    "date": "2026-11-28T03:18:07Z",
+    "msg": "feats 631\u2013632: the exercise page puts the current set first; the hold count calls a record"
    },
    {
-    "date": "2026-11-21T03:57:14Z",
-    "msg": "feat 580: a weight list editor in place of the comma list; OVERLAPS.md (house standard 27)"
+    "date": "2026-11-28T01:25:59Z",
+    "msg": "feat 630: Go on the picker search puts the keyboard away and picks an exact name"
    },
    {
-    "date": "2026-11-21T03:10:43Z",
-    "msg": "feat 579: Strava cardio shows its Strava name and a rough outline of the route"
+    "date": "2026-11-28T01:22:32Z",
+    "msg": "feats 628\u2013629: a female figure for every animation; record and next-set lines in symbols"
    },
    {
-    "date": "2026-11-20T22:52:05Z",
-    "msg": "feat 578: a sound for any coach line \u2014 several clips per moment in turn, a volume each, microphone recording"
+    "date": "2026-11-28T00:10:24Z",
+    "msg": "feat 627: all 100 movement types checked for pops, stability-ball work shows its ball, the rest of the variants"
    },
    {
-    "date": "2026-11-20T22:13:24Z",
-    "msg": "feat 577: what the coach says, routed \u2014 per-line switches, how often, a talk budget, mute, and new lines"
+    "date": "2026-11-27T19:38:37Z",
+    "msg": "feat 626: the lifter no longer pops, and variants draw as their name says"
    },
    {
-    "date": "2026-11-20T17:47:35Z",
-    "msg": "feats 571-576: plan editor fixes, one-button Fix weights, plan requests, POD effort, weight list, chart switches + carousel"
+    "date": "2026-11-27T14:36:27Z",
+    "msg": "feats 622\u2013625: the gold figure, every movement animated, twinkling map labels, GIF export"
    }
   ]
  },
  "Tachyread": {
-  "pushed_at": "2026-11-21T03:49:43Z",
+  "pushed_at": "2026-11-28T22:37:30Z",
   "stars": 0,
   "created": "2026-05-30T03:41:56Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -156,48 +155,49 @@
    14,
    56,
    34,
-   8
+   8,
+   7
   ],
   "changes": [
    {
-    "date": "2026-11-21T03:47:40Z",
-    "msg": "OVERLAPS.md: the register of overlaps with other apps and the hub"
+    "date": "2026-11-28T22:35:39Z",
+    "msg": "Fix two placeholders renamed with the chunk -> passage wording"
    },
    {
-    "date": "2026-11-21T03:45:12Z",
-    "msg": "Languages batch 7: numbers and dates through appFont.fmt, right-to-left layout"
+    "date": "2026-11-28T22:29:52Z",
+    "msg": "Audiobook Command Centre tidy-up; \"chunk\" is \"passage\""
    },
    {
-    "date": "2026-11-21T03:24:54Z",
-    "msg": "Languages batch 6 (Help, Grab Text, biometrics, eye warm-up, comfort, pickers)"
+    "date": "2026-11-28T22:15:32Z",
+    "msg": "One shared camera stream; clean-up"
    },
    {
-    "date": "2026-11-20T22:56:41Z",
-    "msg": "Languages batch 5 (audio and voice)"
+    "date": "2026-11-28T22:00:50Z",
+    "msg": "Biometric Controls: a Settings section in four parts; quick list shows every control"
    },
    {
-    "date": "2026-11-20T22:28:13Z",
-    "msg": "Languages batch 4 (typing)"
+    "date": "2026-11-28T21:51:36Z",
+    "msg": "Follow my voice: Keep as audiobook"
    },
    {
-    "date": "2026-11-20T12:22:58Z",
-    "msg": "CI and deploy: skip onnxruntime-node's CUDA download"
+    "date": "2026-11-28T21:38:06Z",
+    "msg": "Follow my voice: own menu item and shortcut, settings on the card; names"
    },
    {
-    "date": "2026-11-20T12:21:40Z",
-    "msg": "Languages batch 3 (Trackyread) + the shared base theme list"
+    "date": "2026-11-28T21:21:36Z",
+    "msg": "Camera: one picture on screen; the feed's off switch covers every camera user"
    },
    {
-    "date": "2026-11-15T04:01:50Z",
-    "msg": "Languages batch 2 (the reader) + data inventory + session ledger"
+    "date": "2026-11-28T20:12:19Z",
+    "msg": "Reading aloud: repeated words no longer pull the place ahead"
    },
    {
-    "date": "2026-11-14T16:46:29Z",
-    "msg": "Languages batch 1 (menus, tabs, controls, settings, data, fonts) + CSP + npm audit in CI"
+    "date": "2026-11-28T20:03:15Z",
+    "msg": "Share read-aloud and narration sessions through shared-speech.json (standard 27)"
    },
    {
-    "date": "2026-11-14T03:18:47Z",
-    "msg": "Session review: reply field is `reviews` (house standard 18); never commit temp scripts"
+    "date": "2026-11-28T18:53:41Z",
+    "msg": "Listen window: detailed view of the prepared audio; several queues"
    }
   ]
  },
@@ -206,7 +206,6 @@
   "stars": 0,
   "created": "2026-05-31T13:07:16Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -257,7 +256,8 @@
    0,
    0,
    3,
-   2
+   2,
+   0
   ],
   "changes": [
    {
@@ -303,11 +303,10 @@
   ]
  },
  "GuitarPicker": {
-  "pushed_at": "2026-11-20T17:35:21Z",
-  "stars": 3,
+  "pushed_at": "2026-11-22T14:13:24Z",
+  "stars": 4,
   "created": "2026-05-30T03:46:51Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -358,9 +357,14 @@
    0,
    0,
    10,
-   9
+   9,
+   1
   ],
   "changes": [
+   {
+    "date": "2026-11-22T14:13:19Z",
+    "msg": "Sync without overwrites: onto appFont.cloud.syncDoc, plus OVERLAPS.md"
+   },
    {
     "date": "2026-11-20T17:34:28Z",
     "msg": "Bring back 12 old app skins as GuitarPicker's own extra themes"
@@ -396,10 +400,6 @@
    {
     "date": "2026-11-14T02:01:04Z",
     "msg": "Google picture always visible at the top while synced (font.js <app-account>); tap opens sync settings"
-   },
-   {
-    "date": "2026-11-11T02:30:14Z",
-    "msg": "Cowork v2: describe the coach channel so replies are reviewed, not raw JSON"
    }
   ]
  },
@@ -408,7 +408,6 @@
   "stars": 0,
   "created": "2026-05-30T03:41:43Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -459,7 +458,8 @@
    0,
    0,
    9,
-   4
+   4,
+   0
   ],
   "changes": [
    {
@@ -505,11 +505,10 @@
   ]
  },
  "BodybuildingProgressCoach": {
-  "pushed_at": "2026-11-21T15:15:59Z",
+  "pushed_at": "2026-11-22T13:15:51Z",
   "stars": 0,
   "created": "2026-05-31T12:59:37Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -560,9 +559,14 @@
    0,
    0,
    10,
+   5,
    5
   ],
   "changes": [
+   {
+    "date": "2026-11-22T13:14:23Z",
+    "msg": "Sync without overwrites: record merge through appFont.cloud.syncDoc (standard 30)"
+   },
    {
     "date": "2026-11-21T15:14:54Z",
     "msg": "AI judge: cowork reads the posing photos themselves (pose review, check-in review, coach)"
@@ -598,10 +602,6 @@
    {
     "date": "2026-11-14T02:01:09Z",
     "msg": "Google picture always visible at the top while synced (font.js <app-account>); tap opens sync settings"
-   },
-   {
-    "date": "2026-11-11T02:31:01Z",
-    "msg": "Cowork v2: describe the coach channel (review, preview text, undo)"
    }
   ]
  },
@@ -610,7 +610,6 @@
   "stars": 0,
   "created": "2026-08-02T20:21:43Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -661,7 +660,8 @@
    0,
    0,
    12,
-   3
+   3,
+   0
   ],
   "changes": [
    {
@@ -744,7 +744,6 @@
    0,
    0,
    0,
-   0,
    1,
    0,
    0,
@@ -762,7 +761,8 @@
    0,
    0,
    12,
-   4
+   4,
+   0
   ],
   "changes": [
    {
@@ -808,11 +808,10 @@
   ]
  },
  "SpeechImprover": {
-  "pushed_at": "2026-11-21T14:48:54Z",
+  "pushed_at": "2026-11-28T20:04:25Z",
   "stars": 0,
   "created": "2026-05-30T03:44:29Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -863,9 +862,26 @@
    0,
    0,
    14,
-   7
+   7,
+   5
   ],
   "changes": [
+   {
+    "date": "2026-11-28T20:03:20Z",
+    "msg": "Import Tachyread's speaking from shared-speech.json on every sync (standard 27)"
+   },
+   {
+    "date": "2026-11-22T14:15:12Z",
+    "msg": "Cowork: drop the last folder-method code (standard 3)"
+   },
+   {
+    "date": "2026-11-22T14:13:16Z",
+    "msg": "Cloud sync through appFont.cloud.syncDoc (standard 30): record merge, newest change wins"
+   },
+   {
+    "date": "2026-11-22T14:07:37Z",
+    "msg": "Dates through appFont.fmt (standard 28); recognizer follows the reader's English variant"
+   },
    {
     "date": "2026-11-21T14:47:57Z",
     "msg": "Just speak: live score and trend lines; house standards 26 and 27"
@@ -889,22 +905,6 @@
    {
     "date": "2026-11-14T16:36:41Z",
     "msg": "Languages (house standard 20), first slice: shell + dashboard in 16 machine-translated languages"
-   },
-   {
-    "date": "2026-11-14T03:30:55Z",
-    "msg": "Transcript is clamped (data-clamp) so long takes don't bury the report buttons"
-   },
-   {
-    "date": "2026-11-14T03:09:18Z",
-    "msg": "AI speech review channel (house standard 18): an AI grade beside the app's score"
-   },
-   {
-    "date": "2026-11-14T02:01:15Z",
-    "msg": "Google picture always visible at the top while synced (font.js <app-account>); tap opens sync settings"
-   },
-   {
-    "date": "2026-11-11T12:52:34Z",
-    "msg": "Report: per-attribute +/- vs last take; splits score every attribute per part"
    }
   ]
  },
@@ -913,7 +913,6 @@
   "stars": 0,
   "created": "2026-08-02T21:11:16Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -964,7 +963,8 @@
    0,
    0,
    12,
-   3
+   3,
+   0
   ],
   "changes": [
    {
@@ -1010,11 +1010,10 @@
   ]
  },
  "MacroTrackro": {
-  "pushed_at": "2026-11-21T14:03:49Z",
+  "pushed_at": "2026-11-22T13:01:41Z",
   "stars": 0,
   "created": "2026-05-31T13:03:17Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -1065,9 +1064,14 @@
    0,
    0,
    1,
-   0
+   0,
+   4
   ],
   "changes": [
+   {
+    "date": "2026-11-22T13:00:31Z",
+    "msg": "Sync through appFont.cloud.syncDoc with a record-by-record merge"
+   },
    {
     "date": "2026-11-21T14:02:56Z",
     "msg": "Agent notes: the repo is public and deploys to Pages"
@@ -1137,7 +1141,6 @@
    0,
    0,
    0,
-   0,
    5,
    0,
    0,
@@ -1162,7 +1165,8 @@
    0,
    0,
    11,
-   5
+   5,
+   1
   ],
   "changes": [
    {
@@ -1208,11 +1212,10 @@
   ]
  },
  "Run315": {
-  "pushed_at": "2026-11-21T13:39:44Z",
+  "pushed_at": "2026-11-22T13:05:10Z",
   "stars": 0,
   "created": "2026-09-06T21:00:29Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -1263,9 +1266,18 @@
    26,
    0,
    27,
-   12
+   12,
+   4
   ],
   "changes": [
+   {
+    "date": "2026-11-22T13:03:45Z",
+    "msg": "Standards warnings cleared: no hard-coded locales or month lists, heatmap key escaped and translated"
+   },
+   {
+    "date": "2026-11-22T02:39:03Z",
+    "msg": "ISO dates through appFont.fmt (standard 28), and the overlaps register (standard 27)"
+   },
    {
     "date": "2026-11-21T03:23:56Z",
     "msg": "No home-folder paths in the tests: the real-file smoke tests read RUN315_GARMIN_ZIP / RUN315_FIT_DIR"
@@ -1297,14 +1309,6 @@
    {
     "date": "2026-11-15T13:05:00Z",
     "msg": "Languages, chunk 2: Today, Activities and the activity page in 16 languages"
-   },
-   {
-    "date": "2026-11-15T03:51:49Z",
-    "msg": "Heatmap no longer throws on a device with no runs yet (its empty state has no map)"
-   },
-   {
-    "date": "2026-11-15T03:47:27Z",
-    "msg": "House themes, a CSP, the data inventory and the session ledger; locales load"
    }
   ]
  },
@@ -1313,7 +1317,6 @@
   "stars": 0,
   "created": "2026-09-06T21:15:14Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -1364,7 +1367,8 @@
    0,
    0,
    12,
-   10
+   10,
+   0
   ],
   "changes": [
    {
@@ -1410,11 +1414,10 @@
   ]
  },
  "MusicStudio": {
-  "pushed_at": "2026-11-15T03:41:01Z",
+  "pushed_at": "2026-11-21T17:55:01Z",
   "stars": 0,
   "created": "2026-08-12T22:53:10Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -1465,9 +1468,14 @@
    0,
    4,
    14,
-   6
+   6,
+   1
   ],
   "changes": [
+   {
+    "date": "2026-11-21T17:54:07Z",
+    "msg": "Launcher: accept-edits instead of skipping all permission prompts"
+   },
    {
     "date": "2026-11-15T03:40:11Z",
     "msg": "House standards 23 + 25: data inventory and session ledger"
@@ -1503,10 +1511,6 @@
    {
     "date": "2026-11-10T18:44:19Z",
     "msg": "Agent notes: import the house standards, and how to test and deploy this app"
-   },
-   {
-    "date": "2026-11-10T18:41:17Z",
-    "msg": "After each deploy: live check of the published site, then a release tag"
    }
   ]
  },
@@ -1515,7 +1519,6 @@
   "stars": 0,
   "created": "2026-08-25T00:51:45Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -1566,6 +1569,7 @@
    3,
    0,
    8,
+   0,
    0
   ],
   "changes": [
@@ -1656,7 +1660,6 @@
    0,
    0,
    0,
-   0,
    2,
    4,
    6,
@@ -1667,7 +1670,8 @@
    0,
    0,
    14,
-   2
+   2,
+   1
   ],
   "changes": [
    {
@@ -1713,11 +1717,10 @@
   ]
  },
  "InsightMaster": {
-  "pushed_at": "2026-11-15T03:51:59Z",
+  "pushed_at": "2026-11-28T23:24:13Z",
   "stars": 0,
   "created": "2026-08-12T22:54:41Z",
   "weeks": [
-   0,
    0,
    0,
    0,
@@ -1768,53 +1771,54 @@
    0,
    0,
    10,
-   2
+   2,
+   0
   ],
   "changes": [
    {
+    "date": "2026-11-28T23:24:10Z",
+    "msg": "Build: --with-pack <file> validates a content pack against the library"
+   },
+   {
+    "date": "2026-11-28T22:41:17Z",
+    "msg": "Build 11: AI cowork with three channels: coach, sit review, plan builder"
+   },
+   {
+    "date": "2026-11-28T22:27:44Z",
+    "msg": "Build 10: a science-based pass: cyclic sighing, resonance breathing, and more"
+   },
+   {
+    "date": "2026-11-28T22:06:16Z",
+    "msg": "Build 9: 43 more mainstream practices, an Everyday and creative school, two seats"
+   },
+   {
+    "date": "2026-11-28T21:48:31Z",
+    "msg": "Build 8: a full mindfulness library, three-layer progression, seats, mantras, courses"
+   },
+   {
+    "date": "2026-11-28T20:57:44Z",
+    "msg": "OVERLAPS: GymTracker's gold figures are planned for InsightMaster, through one shared figure script"
+   },
+   {
+    "date": "2026-11-28T20:55:06Z",
+    "msg": "OVERLAPS: the hub has no FTH stat; sits all count as PSI"
+   },
+   {
+    "date": "2026-11-28T20:52:18Z",
+    "msg": "Content packs add to the starter instead of replacing it"
+   },
+   {
+    "date": "2026-11-28T20:48:30Z",
+    "msg": "Build 7: cloud sync through appFont.cloud with record merges; ISO dates; overlaps register"
+   },
+   {
     "date": "2026-11-15T03:49:47Z",
     "msg": "Build 6: 17 languages, house themes, and the newer house standards"
-   },
-   {
-    "date": "2026-11-14T02:01:36Z",
-    "msg": "Google picture always visible at the top while synced (font.js <app-account>); tap opens sync settings"
-   },
-   {
-    "date": "2026-11-11T02:34:49Z",
-    "msg": "Build 5: practice coach through the shared cowork panel"
-   },
-   {
-    "date": "2026-11-10T18:54:30Z",
-    "msg": "What's new after updates: whatsnew.json, linked from the page"
-   },
-   {
-    "date": "2026-11-10T18:44:28Z",
-    "msg": "Agent notes: import the house standards, and how to test and deploy this app"
-   },
-   {
-    "date": "2026-11-10T18:41:25Z",
-    "msg": "After each deploy: live check of the published site, then a release tag"
-   },
-   {
-    "date": "2026-11-10T17:51:41Z",
-    "msg": "Build 4: erase only this app's keys, and report sits to the maker portal"
-   },
-   {
-    "date": "2026-11-10T13:09:48Z",
-    "msg": "Deploy only after the checks pass"
-   },
-   {
-    "date": "2026-11-10T03:22:55Z",
-    "msg": "Build 3: house font (Atkinson Hyperlegible) with a reader font choice under Settings"
-   },
-   {
-    "date": "2026-11-10T00:52:14Z",
-    "msg": "Test: wait for the service worker to finish activating instead of racing it"
    }
   ]
  },
  "CelebrityCrusher": {
-  "pushed_at": "2026-11-21T04:20:29Z",
+  "pushed_at": "2026-11-22T14:19:51Z",
   "stars": 0,
   "created": "2026-11-09T23:08:47Z",
   "weeks": [
@@ -1867,11 +1871,19 @@
    0,
    0,
    0,
-   0,
    12,
-   4
+   4,
+   3
   ],
   "changes": [
+   {
+    "date": "2026-11-22T14:18:59Z",
+    "msg": "Sync without overwrites, and cowork through the cloud (standards 1, 3, 30)"
+   },
+   {
+    "date": "2026-11-22T02:36:40Z",
+    "msg": "Ledger: log only what happened here (standard 25, revised)"
+   },
    {
     "date": "2026-11-21T04:19:27Z",
     "msg": "Overlaps register (house standard 27)"
@@ -1903,19 +1915,11 @@
    {
     "date": "2026-11-10T18:44:30Z",
     "msg": "Agent notes: import the house standards, and how to test and deploy this app"
-   },
-   {
-    "date": "2026-11-10T18:41:28Z",
-    "msg": "After each deploy: live check of the published site, then a release tag"
-   },
-   {
-    "date": "2026-11-10T17:55:14Z",
-    "msg": "House standards: local days, self-hosted fonts, erase, portal activity"
    }
   ]
  },
  "LanguageLab": {
-  "pushed_at": "2026-11-20T22:12:39Z",
+  "pushed_at": "2026-11-22T14:17:02Z",
   "stars": 0,
   "created": "2026-11-15T15:39:55Z",
   "weeks": [
@@ -1969,10 +1973,14 @@
    0,
    0,
    0,
-   0,
-   107
+   107,
+   1
   ],
   "changes": [
+   {
+    "date": "2026-11-22T14:16:59Z",
+    "msg": "Sync through appFont.cloud.syncDoc; OVERLAPS.md; flow test drives cowork v5's cloud"
+   },
    {
     "date": "2026-11-20T17:37:08Z",
     "msg": "The 36 new stories after a second read: 34 sentences reworded, twelve glosses and notes put right"
@@ -2008,10 +2016,6 @@
    {
     "date": "2026-11-20T17:20:20Z",
     "msg": "Four more French stories (two B1, two B2): 48 French texts"
-   },
-   {
-    "date": "2026-11-20T17:18:05Z",
-    "msg": "The texts of the last twelve languages after a harder read: 161 sentences reworded"
    }
   ]
  }
