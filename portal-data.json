@@ -1,6 +1,6 @@
 {
  "GymTracker315": {
-  "pushed_at": "2026-12-06T20:54:25Z",
+  "pushed_at": "2026-12-26T14:43:50Z",
   "stars": 0,
   "created": "2026-05-30T03:53:46Z",
   "weeks": [
@@ -26,82 +26,82 @@
    0,
    0,
    0,
-   0,
-   0,
-   2,
-   65,
-   129,
-   58,
-   71,
+   42,
+   131,
+   73,
+   79,
    21,
    0,
-   12,
+   9,
+   9,
+   4,
+   14,
+   19,
+   5,
+   8,
+   1,
+   0,
+   1,
+   0,
+   0,
+   3,
+   11,
    8,
    3,
-   13,
-   20,
-   6,
-   6,
-   1,
-   0,
-   1,
-   0,
-   0,
-   3,
-   14,
-   5,
-   3,
-   23,
+   22,
+   15,
    16,
-   21,
-   30,
-   81
+   29,
+   88,
+   10,
+   9,
+   51
   ],
   "changes": [
    {
-    "date": "2026-12-06T20:39:13Z",
-    "msg": "feat 851-876: push-ups and wall stretches; leg raises and hip thrusts; down dogs and floor poses; thrusters, burpees and boxing; rollouts, climbs and pulldowns; maces, planks and seated rows; wrist work, leg presses and Olympic lifts; overhead extensions, pistols and slams; smashes, L-sits and planches; kneeling crunches, machine curls and pullovers; SkiErg, tai chi, throws and Jefferson curls; ladders, Nordics, carries and dips; hack squats, machine rows, sit-ups and swims"
+    "date": "2026-12-26T14:35:46Z",
+    "msg": "feat 971: the last of the reviewed drawings, about 110: gloves, both legs kick, fists that tilt with the mace, foot drills up close, a gripper with its spring"
    },
    {
-    "date": "2026-12-06T20:19:22Z",
-    "msg": "feat 867, 877: ropes, side planks, wrist rollers and crunch machines; the tire goes over"
+    "date": "2026-12-26T13:26:01Z",
+    "msg": "feat 970: about 110 more drawings put right: loads hugged, machine handles that move like the machine, battle ropes and squats as described, thick grips that show"
    },
    {
-    "date": "2026-12-06T19:45:34Z",
-    "msg": "feat 857-865: quadruped, balance and battle-rope drills; side bends, get-ups and decks; lateral lunges, mountain climbers and bikes; shrugs, squats and dead bugs; curls, calf raises, flys and inverted rows"
+    "date": "2026-12-26T06:04:11Z",
+    "msg": "feat 969: YBells drawn as YBells, free hands where the text puts them, about 30 better opening views, and leg press pads that carry the back"
    },
    {
-    "date": "2026-12-05T23:43:42Z",
-    "msg": "feat 852-866: jumps that travel and crunches that reach; pull-ups, dead hangs and loads; suspension and neck drills; bridges and rest drills; leg swings, side-lying work and leg curls; skull crushers, sleds and chest presses; lateral raises, levers, machine presses and jumping jacks"
+    "date": "2026-12-26T05:16:57Z",
+    "msg": "feat 968: the last 116 reported drawings put right: partners drawn, a stair machine that sinks, racked cluster rests, foot drills up close"
    },
    {
-    "date": "2026-12-04T22:50:20Z",
-    "msg": "feat 833, 837, 841, 847, 849: squats show what they say; curls set up and held as done; rows by their setup; handstands; the bodyweight triceps extension"
+    "date": "2026-12-26T04:02:32Z",
+    "msg": "feat 967: about 50 more drawings put right: juggled bells leave the hand, clubs go round the head, the box jump-over turns round, snatches pull on long arms"
    },
    {
-    "date": "2026-12-04T21:52:42Z",
-    "msg": "feat 834-850: swings and floor deadlifts; overhead presses; twists and chops; mace and club swings; bench presses; carries with a real stride; Olympic and kettlebell lifts lowered the way they are lowered; lunges and split squats; smashes and ball stretches; push-ups that lock out; runs and walks that take real steps; rear-delt work"
+    "date": "2026-12-26T03:17:46Z",
+    "msg": "feat 966: hands that hold the thing the way it is held: grip tools up close, sandbags, maces, YBells and landmine bars"
    },
    {
-    "date": "2026-12-04T07:25:30Z",
-    "msg": "feat 780-832: squat setups and floor stretches; floor poses, L-sits and dead bugs; the step mill and crawls; flows on hands and feet; push-up, TRX and crunch variants; back extensions, reverse hypers and GHD sit-ups; leg press placement and ball crunches; side-lying and prone shoulder work; handstands, dips and the ice-cream maker; skin the cat and the lying curls; skull crusher and Bayesian variants; plank rows; grip tools; the hand turns with the grip (curls, pull-ups, pulldowns, rows); snatch starts and kettlebell deadlifts; front squats, the V-crunch and the camel; paces for runs, rows, walks and air bikes; windmills, carries and tibialis raises; ab machines and the reverse hack squat; stability-ball drills; around the world; step-up variants; the standing post and side-plank reach; shuttles, the hill sprint and suspension rows; sumo and curl squats; single-leg hip thrusts; named implements (clubs, maces, kettlebells, sandbags, the landmine, cables, the Smith machine); bands on banded variants; holds; inclines and declines; the standing pulldown and kneeling Jefferson curl; overhead squats with no bar; side-lying raises and the side jackknife; the drags; sweeps of the whole catalogue for reach, the floor and backward knees"
+    "date": "2026-12-26T02:13:31Z",
+    "msg": "feat 965: thrown things leave the hands, one-arm lifts use one arm, and about 100 drawings are put right"
    },
    {
-    "date": "2026-12-02T23:03:57Z",
-    "msg": "feat 764-779: upper-back, calf, shin, hamstring, quad and hip smashes; the wrist roller turns; kettlebell cleans and snatches swing; the swing family; get-ups; breaths and habits; club and mace patterns; cable presses, laterals and turns; SkiErg and skiing; ball bridges and wall squats; cleans from the hang, blocks and squat, and box drills; turning, obstacle burpees and the 180 jump; travelling walks"
+    "date": "2026-12-25T17:02:28Z",
+    "msg": "feat 964: words you can read beside the figure, the right muscles lit, and a muscle list for every exercise"
    },
    {
-    "date": "2026-12-02T20:38:05Z",
-    "msg": "feat 744-763: the mace 10-to-2 and bag spins; ab exercises; dips and bridges; push-ups on handles, rings and straps; pull-up variations; back-squat setups; pulldown attachments; row handles and machines; four deadlifts; flies, raises and pushdowns; hanging raises and shrugs; curls; hip thrusts and ab wheels; calf setups; jumps and hops; bikes and skipping; wrist and club work; leg machines and sissy squats; sit-ups and burpees; two dozen mobility drills each their own shape"
+    "date": "2026-12-23T17:17:21Z",
+    "msg": "feat 963: the 79 missing exercises, each with text, drawing, muscles and a set-up guide"
    },
    {
-    "date": "2026-12-02T17:16:11Z",
-    "msg": "feat 735-743: hands and feet reach their targets; good mornings stand and hinge; seal, Pendlay and other rows; box, heels-up, Jefferson and other squats; carries hold their loads as named; runs and drills on the ground; overhead presses each move their own way; pull-up kit (belt, towels, band, fat grips, commando); kettlebell squat holds, bench boards, pins, bands, and the band press"
+    "date": "2026-12-23T15:08:21Z",
+    "msg": "feat 962: a run counts once on every device, and the last change to each setting, entry and workout wins"
    }
   ]
  },
  "Tachyread": {
-  "pushed_at": "2026-12-06T00:09:08Z",
+  "pushed_at": "2026-12-23T17:18:43Z",
   "stars": 0,
   "created": "2026-05-30T03:41:56Z",
   "weeks": [
@@ -127,82 +127,82 @@
    0,
    0,
    0,
-   0,
-   0,
-   1,
-   17,
-   32,
-   50,
-   35,
-   55,
-   122,
-   21,
-   53,
-   34,
-   62,
+   18,
+   13,
+   61,
+   37,
+   49,
+   110,
    39,
-   12,
-   0,
-   5,
-   8,
-   2,
+   55,
+   24,
+   62,
+   53,
    6,
-   2,
+   6,
+   5,
    4,
-   45,
-   34,
-   14,
-   60,
-   33,
+   6,
+   0,
    8,
-   20,
+   3,
+   32,
+   48,
+   14,
+   56,
+   34,
+   8,
+   7,
+   25,
+   3,
+   0,
    11
   ],
   "changes": [
    {
-    "date": "2026-12-06T00:07:22Z",
-    "msg": "Avatars: cheers at a goal and a finished book, a greeting on return; pace against your own"
+    "date": "2026-12-23T17:16:54Z",
+    "msg": "Panels as floating windows and slide-ins; movable tabs and controls; memory readout"
    },
    {
-    "date": "2026-12-05T15:03:01Z",
-    "msg": "OVERLAPS: the neighbourhood peek is drawn twice (Tachyread, GymTracker); reviewed 2026-12-05"
+    "date": "2026-12-22T14:43:06Z",
+    "msg": "Free pane grid on desktop: any order, stacked panes, empty space, centred text"
    },
    {
-    "date": "2026-12-05T15:00:32Z",
-    "msg": "Avatars: one app-wide switch and face; the face grid lives in Settings"
+    "date": "2026-12-22T14:08:37Z",
+    "msg": "Reading time: pointer movement over the text counts as reading, with thresholds"
    },
    {
-    "date": "2026-12-04T22:53:26Z",
-    "msg": "Avatars: a desktop home (120 px in the dock, themed card, hover line); chips keep their spot"
+    "date": "2026-12-22T03:55:31Z",
+    "msg": "Cursor and crosshair effects with a theme per work; reading helpers; People & terms pane"
    },
    {
-    "date": "2026-12-04T22:41:09Z",
-    "msg": "Avatars: honest moods (pauses, voices, a talking mouth, a blink)"
+    "date": "2026-12-22T02:43:20Z",
+    "msg": "Notes and Maps panes beside the text; AI runner operation \"Maps for books\""
    },
    {
-    "date": "2026-12-04T22:31:16Z",
-    "msg": "Trackyread: a book's neighbourhood from the book itself"
+    "date": "2026-12-22T02:20:25Z",
+    "msg": "Standards: Back and addresses, ? key list, shortcuts, tile dropdowns on touch, sync holds, two-device test"
    },
    {
-    "date": "2026-12-04T22:16:53Z",
-    "msg": "Avatars: one flat renderer; 3D path, hands, extra avatars, art styles and sheep removed"
+    "date": "2026-12-22T02:05:12Z",
+    "msg": "Deps: mammoth 1.13.1 (advisory GHSA-fp33-4hh4-xjj5; the audit step refused 1.12.0)"
    },
    {
-    "date": "2026-12-04T21:57:32Z",
-    "msg": "Tabs: an option for one tab row per reading queue"
+    "date": "2026-12-22T01:55:35Z",
+    "msg": "Trackyread: search box, details drawer, status menu, phone layout, dashboard tiles"
    },
    {
-    "date": "2026-12-04T21:46:39Z",
-    "msg": "Dependencies: patched cross-spawn, dompurify and tar (npm audit)"
+    "date": "2026-12-20T14:27:31Z",
+    "msg": "Typing history syncs to the cloud; a tab's menu opens its book's author page"
    },
    {
-    "date": "2026-12-04T21:40:23Z",
-    "msg": "Avatars: one flat face everywhere, drawn right"
+    "date": "2026-12-20T12:49:28Z",
+    "msg": "Deps: Vite 8.4.4 (advisory against the dev server; the audit step refused the older one)"
    }
   ]
  },
  "ChessRetabled": {
-  "pushed_at": "2026-11-15T13:07:17Z",
+  "pushed_at": "2026-12-23T05:46:24Z",
   "stars": 0,
   "created": "2026-05-31T13:07:16Z",
   "weeks": [
@@ -228,22 +228,19 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
    4,
    0,
-   25,
+   22,
    19,
-   0,
+   3,
    0,
    0,
    0,
    0,
    24,
    4,
-   4,
    0,
+   4,
    0,
    0,
    0,
@@ -257,9 +254,16 @@
    3,
    2,
    0,
-   0
+   0,
+   0,
+   0,
+   1
   ],
   "changes": [
+   {
+    "date": "2026-12-23T05:46:03Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
    {
     "date": "2026-11-15T12:47:41Z",
     "msg": "Adopt the house standards: one gate, local days, erase, CSP, cowork v2, house themes"
@@ -295,16 +299,12 @@
    {
     "date": "2026-08-05T19:29:23Z",
     "msg": "Mirror Tachyread's Drive sync, and reuse its OAuth client"
-   },
-   {
-    "date": "2026-08-05T17:42:13Z",
-    "msg": "Give the app its own scrolling, and its own scrollbars"
    }
   ]
  },
  "GuitarPicker": {
-  "pushed_at": "2026-11-22T14:13:24Z",
-  "stars": 4,
+  "pushed_at": "2026-12-26T23:13:05Z",
+  "stars": 5,
   "created": "2026-05-30T03:46:51Z",
   "weeks": [
    0,
@@ -329,38 +329,42 @@
    0,
    0,
    0,
+   13,
    0,
-   0,
-   6,
-   7,
-   0,
+   1,
    3,
-   2,
-   0,
+   1,
    0,
    0,
    0,
    0,
    7,
    4,
-   2,
-   1,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   15,
    3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   10,
+   9,
    1,
+   0,
+   0,
+   0,
    0
   ],
   "changes": [
+   {
+    "date": "2026-12-26T23:13:00Z",
+    "msg": "Sync: removing an AI review survives a merge (latest change wins)"
+   },
    {
     "date": "2026-11-22T14:13:19Z",
     "msg": "Sync without overwrites: onto appFont.cloud.syncDoc, plus OVERLAPS.md"
@@ -396,15 +400,11 @@
    {
     "date": "2026-11-14T03:21:20Z",
     "msg": "AI practice review channel (house standard 18)"
-   },
-   {
-    "date": "2026-11-14T02:01:04Z",
-    "msg": "Google picture always visible at the top while synced (font.js <app-account>); tap opens sync settings"
    }
   ]
  },
  "BlackMirrorBikeRide": {
-  "pushed_at": "2026-11-15T13:02:49Z",
+  "pushed_at": "2026-12-26T16:01:16Z",
   "stars": 0,
   "created": "2026-05-30T03:41:43Z",
   "weeks": [
@@ -430,10 +430,7 @@
    0,
    0,
    0,
-   0,
-   0,
-   2,
-   5,
+   7,
    0,
    0,
    0,
@@ -444,68 +441,71 @@
    0,
    15,
    2,
-   1,
-   1,
    0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   11,
    2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   9,
+   4,
+   0,
+   0,
+   0,
    0,
    0
   ],
   "changes": [
    {
-    "date": "2026-11-15T13:01:35Z",
-    "msg": "16 machine-translated languages; dates and numbers follow the reader's locale"
+    "date": "2026-12-26T15:59:01Z",
+    "msg": "Mirror Island: an invented world to ride, with a glass tunnel, a world's fair, a night quarter, a clockwork works, a long climb and four set courses"
    },
    {
-    "date": "2026-11-15T03:44:08Z",
-    "msg": "House theme list and palette, data inventory, session ledger"
+    "date": "2026-12-26T15:17:58Z",
+    "msg": "Training plans the AI coach can adjust, level and badges with ornaments for the bike, and a city guide for New York"
    },
    {
-    "date": "2026-11-14T16:40:39Z",
-    "msg": "AI ride review channel, Content-Security-Policy, audited CI"
+    "date": "2026-12-26T15:07:55Z",
+    "msg": "Company on the road: 28 animals and contraptions that ride along at their real speeds, kept with the ride and collected on a page"
    },
    {
-    "date": "2026-11-14T02:01:06Z",
-    "msg": "Google picture always visible at the top while synced (font.js <app-account>); tap opens sync settings"
+    "date": "2026-12-26T14:44:27Z",
+    "msg": "New York: free ride through Central Park and Midtown with turns at every junction, two set courses, and voice commands"
    },
    {
-    "date": "2026-11-11T02:30:13Z",
-    "msg": "Cowork v2: coach replies are reviewed before they apply, with undo"
+    "date": "2026-12-26T13:53:44Z",
+    "msg": "Cascade Folly: a course with a bridge, tunnel, cave, waterfall and doorway; the map shows which road is on top"
    },
    {
-    "date": "2026-11-10T18:54:32Z",
-    "msg": "What's new, device-following default theme, live after-deploy check"
+    "date": "2026-12-26T13:42:08Z",
+    "msg": "Pictures: photo mode, a best picture for every ride, course tiles with a route finder; hold these watts; power curve and fitness"
    },
    {
-    "date": "2026-11-10T18:43:58Z",
-    "msg": "Agent notes: import the house standards, and how to test and deploy this app"
+    "date": "2026-12-26T13:26:46Z",
+    "msg": "Workouts by goal and length, fitted to the course or following the road, with a builder and a result for each block"
    },
    {
-    "date": "2026-11-10T17:50:03Z",
-    "msg": "Erase-all-data control; CI runs every suite and deploys from main"
+    "date": "2026-12-26T13:19:57Z",
+    "msg": "Races against computer riders, and pacers at seven levels"
    },
    {
-    "date": "2026-11-10T15:52:37Z",
-    "msg": "Ignore the local RESUME CLAUDE launcher"
+    "date": "2026-12-26T13:01:33Z",
+    "msg": "AI coach through the reader's own cloud; rides matched to Garmin and Strava; back button, addresses, key list, shortcuts, five-year test"
    },
    {
-    "date": "2026-11-10T13:54:41Z",
-    "msg": "Third-party notices for three.js"
+    "date": "2026-12-26T12:51:09Z",
+    "msg": "Fourteen cameras with a cinematic mode; map styles, distance marks and close-up; hill profile; climbs on their own"
    }
   ]
  },
  "BodybuildingProgressCoach": {
-  "pushed_at": "2026-11-22T13:15:51Z",
+  "pushed_at": "2026-12-26T01:25:20Z",
   "stars": 0,
   "created": "2026-05-31T12:59:37Z",
   "weeks": [
@@ -531,9 +531,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
    9,
    0,
    0,
@@ -545,8 +542,8 @@
    0,
    9,
    4,
-   4,
-   2,
+   0,
+   6,
    0,
    0,
    0,
@@ -557,12 +554,23 @@
    0,
    0,
    0,
-   15,
-   4,
-   1,
-   0
+   10,
+   5,
+   5,
+   0,
+   0,
+   0,
+   1
   ],
   "changes": [
+   {
+    "date": "2026-12-26T01:23:49Z",
+    "msg": "Me, open poses, appearance tracking, GymTracker look and measurements, timelapse rebuilt"
+   },
+   {
+    "date": "2026-12-23T05:25:54Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
    {
     "date": "2026-11-22T13:14:23Z",
     "msg": "Sync without overwrites: record merge through appFont.cloud.syncDoc (standard 30)"
@@ -594,14 +602,6 @@
    {
     "date": "2026-11-14T16:43:24Z",
     "msg": "Pose review: an AI grade for each geometry-graded posing photo (cowork channel)"
-   },
-   {
-    "date": "2026-11-14T16:38:06Z",
-    "msg": "Security: Content-Security-Policy, and a locked-down CI supply chain"
-   },
-   {
-    "date": "2026-11-14T02:01:09Z",
-    "msg": "Google picture always visible at the top while synced (font.js <app-account>); tap opens sync settings"
    }
   ]
  },
@@ -639,27 +639,27 @@
    0,
    0,
    0,
-   0,
-   0,
    1,
    0,
+   17,
+   5,
    0,
-   19,
-   3,
-   1,
-   1,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   13,
    2,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   12,
+   3,
+   0,
+   0,
+   0,
    0,
    0
   ],
@@ -707,7 +707,7 @@
   ]
  },
  "MicroMiniger": {
-  "pushed_at": "2026-11-14T16:36:49Z",
+  "pushed_at": "2026-12-23T05:27:32Z",
   "stars": 0,
   "created": "2026-08-08T13:26:44Z",
   "weeks": [
@@ -740,15 +740,12 @@
    0,
    0,
    0,
-   0,
-   0,
    1,
    0,
    0,
-   2,
-   2,
-   1,
-   2,
+   4,
+   0,
+   3,
    0,
    0,
    0,
@@ -759,12 +756,19 @@
    0,
    0,
    0,
-   16,
+   12,
+   4,
    0,
    0,
-   0
+   0,
+   0,
+   1
   ],
   "changes": [
+   {
+    "date": "2026-12-23T05:26:00Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
    {
     "date": "2026-11-14T16:35:54Z",
     "msg": "Translations in 16 languages (machine translated), RTL-ready, and least-privilege CI"
@@ -800,10 +804,6 @@
    {
     "date": "2026-11-10T18:35:55Z",
     "msg": "After each deploy: live check of the published site, then a release tag"
-   },
-   {
-    "date": "2026-11-10T15:53:15Z",
-    "msg": "Ignore the local RESUME CLAUDE launcher"
    }
   ]
  },
@@ -834,25 +834,22 @@
    0,
    0,
    0,
+   6,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   12,
+   7,
    5,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   15,
-   4,
-   8,
-   0,
-   0,
    3,
    0,
+   1,
+   2,
    0,
    0,
    0,
@@ -860,9 +857,12 @@
    0,
    0,
    0,
-   19,
-   4,
+   14,
+   7,
    5,
+   2,
+   0,
+   0,
    0
   ],
   "changes": [
@@ -909,13 +909,10 @@
   ]
  },
  "Mise": {
-  "pushed_at": "2026-11-14T16:36:28Z",
+  "pushed_at": "2026-12-26T12:37:13Z",
   "stars": 0,
   "created": "2026-08-02T21:11:16Z",
   "weeks": [
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -949,6 +946,7 @@
    0,
    5,
    2,
+   0,
    2,
    0,
    0,
@@ -960,13 +958,27 @@
    0,
    0,
    0,
+   12,
+   3,
    0,
-   15,
+   0,
    0,
    0,
    0
   ],
   "changes": [
+   {
+    "date": "2026-12-26T12:36:36Z",
+    "msg": "Shared theme list and safe cloud sync through font.js; screen stays on while cooking"
+   },
+   {
+    "date": "2026-12-26T12:32:34Z",
+    "msg": "Update react-router to 7.18.8: clears the security advisories failing CI"
+   },
+   {
+    "date": "2026-12-26T01:07:47Z",
+    "msg": "Learn to cook: 26-lesson course, 165-term glossary, listen to unread; fix blank page in Chrome 159"
+   },
    {
     "date": "2026-11-14T16:36:25Z",
     "msg": "Security and layout standards: CSP, sandboxed guides, sanitized recipe HTML, locked-down CI; no sideways scroll on phones"
@@ -994,18 +1006,6 @@
    {
     "date": "2026-11-10T18:44:33Z",
     "msg": "Agent notes: import the house standards, and how to test and deploy this app"
-   },
-   {
-    "date": "2026-11-10T18:42:13Z",
-    "msg": "Deploy script: live check of the published site, then a release tag"
-   },
-   {
-    "date": "2026-11-10T15:53:18Z",
-    "msg": "Ignore the local RESUME CLAUDE launcher"
-   },
-   {
-    "date": "2026-11-10T13:54:28Z",
-    "msg": "Add the MIT licence and third-party notices"
    }
   ]
  },
@@ -1036,9 +1036,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
    5,
    0,
    0,
@@ -1063,8 +1060,11 @@
    0,
    0,
    1,
-   3,
-   1,
+   0,
+   4,
+   0,
+   0,
+   0,
    0
   ],
   "changes": [
@@ -1111,7 +1111,7 @@
   ]
  },
  "MarksmanApp": {
-  "pushed_at": "2026-11-21T03:42:51Z",
+  "pushed_at": "2026-12-26T22:48:13Z",
   "stars": 0,
   "created": "2026-05-30T03:50:29Z",
   "weeks": [
@@ -1137,10 +1137,7 @@
    0,
    0,
    0,
-   0,
-   0,
-   1,
-   4,
+   5,
    0,
    0,
    0,
@@ -1163,12 +1160,19 @@
    0,
    0,
    0,
-   12,
+   11,
    5,
+   1,
+   0,
+   0,
    0,
    0
   ],
   "changes": [
+   {
+    "date": "2026-12-26T22:46:30Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
    {
     "date": "2026-11-21T03:41:15Z",
     "msg": "Register the overlaps with the other apps, and pin old backups open"
@@ -1204,10 +1208,6 @@
    {
     "date": "2026-11-10T18:44:12Z",
     "msg": "Agent notes: import the house standards, and how to test and deploy this app"
-   },
-   {
-    "date": "2026-11-10T18:41:09Z",
-    "msg": "After each deploy: live check of the published site, then a release tag"
    }
   ]
  },
@@ -1252,21 +1252,21 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
    6,
    0,
    0,
    0,
    0,
    0,
-   23,
-   3,
-   14,
-   16,
-   11,
-   2,
+   0,
+   26,
+   0,
+   27,
+   12,
+   4,
+   0,
+   0,
+   0,
    0
   ],
   "changes": [
@@ -1313,13 +1313,10 @@
   ]
  },
  "learning-pit": {
-  "pushed_at": "2026-11-20T12:18:04Z",
+  "pushed_at": "2026-12-26T13:38:04Z",
   "stars": 0,
   "created": "2026-09-06T21:15:14Z",
   "weeks": [
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -1365,62 +1362,62 @@
    0,
    0,
    0,
-   13,
-   9,
+   12,
+   10,
    0,
-   0
+   0,
+   0,
+   0,
+   1
   ],
   "changes": [
    {
+    "date": "2026-12-26T13:37:03Z",
+    "msg": "Find it on the map: a place-guessing game, and Where on Earth?"
+   },
+   {
+    "date": "2026-12-26T12:42:50Z",
+    "msg": "University modules and a level for every module"
+   },
+   {
+    "date": "2026-12-26T12:30:18Z",
+    "msg": "To do: 3D models"
+   },
+   {
+    "date": "2026-12-26T00:34:53Z",
+    "msg": "To do: advanced content up to 4th-year undergraduate"
+   },
+   {
+    "date": "2026-12-26T00:34:29Z",
+    "msg": "To do: more public domain images"
+   },
+   {
+    "date": "2026-12-26T00:34:16Z",
+    "msg": "To do: more game modes, including a GeoGuessr-style one"
+   },
+   {
+    "date": "2026-12-26T00:33:45Z",
+    "msg": "To do: filter content by age range and level"
+   },
+   {
+    "date": "2026-12-26T00:33:34Z",
+    "msg": "Add a to-do list: much more content"
+   },
+   {
+    "date": "2026-12-23T05:22:08Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
+   {
     "date": "2026-11-20T12:17:13Z",
     "msg": "Right-to-left layouts mirror properly; headless self-test runner"
-   },
-   {
-    "date": "2026-11-16T23:10:39Z",
-    "msg": "Escape the one translated line the security check flagged"
-   },
-   {
-    "date": "2026-11-16T23:10:27Z",
-    "msg": "The Human Body and Erste W\u00f6rter; the last English corners translated"
-   },
-   {
-    "date": "2026-11-15T13:31:10Z",
-    "msg": "Languages, chunk 8: the last messages, session tools and certificate"
-   },
-   {
-    "date": "2026-11-15T13:25:34Z",
-    "msg": "Languages, chunk 7: import, editor, read-through, quick card and messages"
-   },
-   {
-    "date": "2026-11-15T13:20:00Z",
-    "msg": "Languages, chunk 6: the exercises; CI now really parses app.js"
-   },
-   {
-    "date": "2026-11-15T13:12:13Z",
-    "msg": "Languages, chunks 3-5: library, module screen, exercises, progress and results"
-   },
-   {
-    "date": "2026-11-15T12:54:46Z",
-    "msg": "House standards: themes, security policy, data inventory, CI permissions, session ledger"
-   },
-   {
-    "date": "2026-11-15T03:51:27Z",
-    "msg": "Languages, chunk 1-2: the app speaks 16 more languages on its main screens"
-   },
-   {
-    "date": "2026-11-14T03:32:06Z",
-    "msg": "Study-review: an AI tutor grades each sitting, beside the app's own score"
    }
   ]
  },
  "MusicStudio": {
-  "pushed_at": "2026-12-06T19:52:41Z",
+  "pushed_at": "2026-12-26T23:13:28Z",
   "stars": 0,
   "created": "2026-08-12T22:53:10Z",
   "weeks": [
-   0,
-   0,
-   0,
    0,
    0,
    0,
@@ -1465,13 +1462,40 @@
    0,
    0,
    0,
-   8,
-   15,
-   2,
+   4,
+   14,
+   6,
+   1,
    0,
-   0
+   2,
+   2,
+   2
   ],
   "changes": [
+   {
+    "date": "2026-12-26T23:12:25Z",
+    "msg": "Cowork director: ask an AI for prompts, lyrics, captions and shot lists"
+   },
+   {
+    "date": "2026-12-26T22:46:39Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
+   {
+    "date": "2026-12-23T16:33:19Z",
+    "msg": "Second music service: Google Lyria by your own key, with a budget stop"
+   },
+   {
+    "date": "2026-12-23T13:34:56Z",
+    "msg": "Safety first: keys out of backups, incoming files checked, unknown track types refused"
+   },
+   {
+    "date": "2026-12-12T23:10:18Z",
+    "msg": "Desktop UX: routing, library tree, compact track list, in-app dialogs, safer folders"
+   },
+   {
+    "date": "2026-12-12T03:34:09Z",
+    "msg": "Player: newest load wins, old audio stops at once, queued tracks play their current clip"
+   },
    {
     "date": "2026-12-06T19:51:50Z",
     "msg": "House standards 27, 28, 30: overlaps register, dates via appFont.fmt, cloud sync via appFont.cloud.syncDoc"
@@ -1487,35 +1511,11 @@
    {
     "date": "2026-11-15T03:40:11Z",
     "msg": "House standards 23 + 25: data inventory and session ledger"
-   },
-   {
-    "date": "2026-11-14T16:45:31Z",
-    "msg": "Security standard 22: Content-Security-Policy, sandboxed Markdown, audited CI"
-   },
-   {
-    "date": "2026-11-14T16:42:38Z",
-    "msg": "Translate the interface into 16 languages; right-to-left layout"
-   },
-   {
-    "date": "2026-11-14T16:31:45Z",
-    "msg": "Mark every interface string for translation (house standard 20, step 1)"
-   },
-   {
-    "date": "2026-11-14T03:37:02Z",
-    "msg": "Rename the track variable t \u2192 tk throughout (frees t() for translation)"
-   },
-   {
-    "date": "2026-11-14T01:51:15Z",
-    "msg": "Google picture always visible at the top while synced (font.js <app-account>); tap opens sync settings"
-   },
-   {
-    "date": "2026-11-11T02:27:48Z",
-    "msg": "Cowork v2: review the agent's advice before it replaces yours, with undo"
    }
   ]
  },
  "long-gallery": {
-  "pushed_at": "2026-11-29T02:53:09Z",
+  "pushed_at": "2026-12-26T04:22:51Z",
   "stars": 0,
   "created": "2026-08-25T00:51:45Z",
   "weeks": [
@@ -1554,69 +1554,69 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
    3,
-   13,
-   12,
-   17,
-   13,
-   3,
+   4,
    16,
+   22,
+   10,
+   6,
+   5,
+   11,
    3,
-   0,
    0,
    8,
-   2,
+   0,
+   3,
    1,
-   1
+   2,
+   4,
+   2
   ],
   "changes": [
    {
-    "date": "2026-11-29T02:49:30Z",
-    "msg": "Surprise me: a random handful of unseen works on the Works page; README; sync-check recipe"
+    "date": "2026-12-26T04:19:48Z",
+    "msg": "A glossary of 189 art terms you can also listen to"
    },
    {
-    "date": "2026-11-22T14:16:32Z",
-    "msg": "Sync through appFont.cloud.syncDoc with per-work merge and tombstones; cowork brief in the cloud"
+    "date": "2026-12-26T04:07:44Z",
+    "msg": "Autoplay: tile menu with playing time, marking and notes, zoom options; neighbourhood and world map; wider pages"
    },
    {
-    "date": "2026-11-21T04:26:17Z",
-    "msg": "House standards 21-27: CSP, shared themes, data inventory, overlaps register, CI permissions"
+    "date": "2026-12-22T10:11:20Z",
+    "msg": "A start screen of tiles, one set of keys, shortcuts, and undo instead of a browser popup"
    },
    {
-    "date": "2026-11-21T04:17:54Z",
-    "msg": "Languages: 17 interface languages (16 machine translated), right-to-left for ar/fa/ur"
+    "date": "2026-12-22T01:56:08Z",
+    "msg": "Phone first: tiles instead of dropdowns, quicker Table and Movements, calm sync"
    },
    {
-    "date": "2026-11-11T02:28:18Z",
-    "msg": "Cowork v2: review the agent's advice before it replaces yours, with undo"
+    "date": "2026-12-18T15:13:24Z",
+    "msg": "CI: check out the catalogue and text files the tests need"
    },
    {
-    "date": "2026-11-10T18:50:25Z",
-    "msg": "What's new: whatsnew.json, shown once after an update (readers can silence it)"
+    "date": "2026-12-18T14:56:26Z",
+    "msg": "Load faster: texts on demand, catalogue in its own file"
    },
    {
-    "date": "2026-11-10T18:41:20Z",
-    "msg": "After each deploy: live check of the published site, then a release tag"
+    "date": "2026-12-13T22:21:58Z",
+    "msg": "Back lands where you were; list stepping, mini player, history, faster lists"
    },
    {
-    "date": "2026-11-10T15:46:17Z",
-    "msg": "Leaflet served from this site, not a CDN; deploy only after the checks pass"
+    "date": "2026-12-12T16:44:59Z",
+    "msg": "Fix zoom: picture viewer with pinch, drag and double-tap; Constellation pinch"
    },
    {
-    "date": "2026-11-10T13:19:05Z",
-    "msg": "Self-hosted fonts instead of Google Fonts; erase everything in the sync dialog"
+    "date": "2026-12-11T13:52:09Z",
+    "msg": "Fit in Pages' 1 GB (hd within budget), no blocked Commons zooms; CI checks the site size before deploying"
    },
    {
-    "date": "2026-11-10T03:29:04Z",
-    "msg": "House font: Atkinson Hyperlegible by default, with a font choice on the Progress page"
+    "date": "2026-12-11T13:20:41Z",
+    "msg": "Read-aloud keeps going locked and resumes; status marks on work links; phone tab bar and touch-size controls"
    }
   ]
  },
  "classical-journey": {
-  "pushed_at": "2026-11-29T02:58:28Z",
+  "pushed_at": "2026-12-26T22:48:20Z",
   "stars": 0,
   "created": "2026-09-11T11:26:41Z",
   "weeks": [
@@ -1656,24 +1656,32 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   6,
-   0,
+   2,
+   4,
    6,
    8,
-   14,
-   5,
+   12,
+   7,
    2,
    0,
    0,
-   16,
+   14,
+   2,
+   1,
    1,
    0,
-   1
+   0,
+   0
   ],
   "changes": [
+   {
+    "date": "2026-12-26T22:46:51Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
+   {
+    "date": "2026-12-26T03:51:31Z",
+    "msg": "Autoplay reads every section; Spotify window for pieces with no free recording; one reused listening window"
+   },
    {
     "date": "2026-11-29T02:57:08Z",
     "msg": "Safer cloud sync, Something new, cowork brief through the cloud, ISO dates"
@@ -1705,19 +1713,11 @@
    {
     "date": "2026-11-10T15:46:28Z",
     "msg": "Deploy only after the checks pass"
-   },
-   {
-    "date": "2026-11-10T13:19:13Z",
-    "msg": "Smoke test fails on any third-party request"
-   },
-   {
-    "date": "2026-11-10T12:39:40Z",
-    "msg": "Show the Google account picture on the sync chip and in the sync dialog"
    }
   ]
  },
  "InsightMaster": {
-  "pushed_at": "2026-12-06T20:02:12Z",
+  "pushed_at": "2026-12-22T18:23:01Z",
   "stars": 0,
   "created": "2026-08-12T22:54:41Z",
   "weeks": [
@@ -1753,9 +1753,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0,
    2,
    0,
    0,
@@ -1769,12 +1766,27 @@
    0,
    0,
    0,
-   11,
+   10,
+   2,
+   0,
+   15,
+   2,
    1,
-   11,
-   4
+   1
   ],
   "changes": [
+   {
+    "date": "2026-12-22T18:19:31Z",
+    "msg": "Build 19: every practice has a figure motion, with fallbacks"
+   },
+   {
+    "date": "2026-12-12T03:44:46Z",
+    "msg": "Build 18: a motion pass over the whole app"
+   },
+   {
+    "date": "2026-12-11T13:10:24Z",
+    "msg": "Build 17: Listen to unread study content; breath orb rings"
+   },
    {
     "date": "2026-12-06T19:54:13Z",
     "msg": "Build 16: the timer figure is the gold figure; avatar.js retired"
@@ -1802,23 +1814,11 @@
    {
     "date": "2026-11-28T23:39:58Z",
     "msg": "sync-recipe.mjs: the house two-device sync test can drive this app"
-   },
-   {
-    "date": "2026-11-28T23:24:10Z",
-    "msg": "Build: --with-pack <file> validates a content pack against the library"
-   },
-   {
-    "date": "2026-11-28T22:41:17Z",
-    "msg": "Build 11: AI cowork with three channels: coach, sit review, plan builder"
-   },
-   {
-    "date": "2026-11-28T22:27:44Z",
-    "msg": "Build 10: a science-based pass: cyclic sighing, resonance breathing, and more"
    }
   ]
  },
  "CelebrityCrusher": {
-  "pushed_at": "2026-11-22T14:19:51Z",
+  "pushed_at": "2026-12-23T05:23:26Z",
   "stars": 0,
   "created": "2026-11-09T23:08:47Z",
   "weeks": [
@@ -1867,15 +1867,19 @@
    0,
    0,
    0,
+   12,
+   4,
+   3,
    0,
    0,
    0,
-   15,
-   2,
-   2,
-   0
+   1
   ],
   "changes": [
+   {
+    "date": "2026-12-23T05:22:07Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
    {
     "date": "2026-11-22T14:18:59Z",
     "msg": "Sync without overwrites, and cowork through the cloud (standards 1, 3, 30)"
@@ -1911,10 +1915,6 @@
    {
     "date": "2026-11-10T18:53:37Z",
     "msg": "What's new for the athlete, and no Google Fonts on the original ledger"
-   },
-   {
-    "date": "2026-11-10T18:44:30Z",
-    "msg": "Agent notes: import the house standards, and how to test and deploy this app"
    }
   ]
  },
@@ -1969,11 +1969,11 @@
    0,
    0,
    0,
-   0,
-   0,
-   2,
-   105,
+   107,
    1,
+   0,
+   0,
+   0,
    0
   ],
   "changes": [
@@ -2016,6 +2016,87 @@
    {
     "date": "2026-11-20T17:20:20Z",
     "msg": "Four more French stories (two B1, two B2): 48 French texts"
+   }
+  ]
+ },
+ "SleightOfHand": {
+  "pushed_at": "2026-12-23T05:23:50Z",
+  "stars": 0,
+  "created": "2026-11-22T00:32:53Z",
+  "weeks": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   3
+  ],
+  "changes": [
+   {
+    "date": "2026-12-23T05:22:09Z",
+    "msg": "Offline cache: an update clears only this app's own old copies"
+   },
+   {
+    "date": "2026-12-22T18:09:30Z",
+    "msg": "Motion: one set of animations for screens, dialogs, toasts, presses, stages and bars; off under reduce motion"
+   },
+   {
+    "date": "2026-12-22T17:01:50Z",
+    "msg": "Standards 30-43: merge per setting, session hold and resume, keys, no confirm()"
+   },
+   {
+    "date": "2026-11-22T14:10:42Z",
+    "msg": "Sync without overwrites (house standard 30); cowork through the runner"
+   },
+   {
+    "date": "2026-11-22T00:31:56Z",
+    "msg": "Sleight of Hand: a training portal for ten arts of the hands"
    }
   ]
  }

@@ -430,5 +430,27 @@
       "Graded stories and dialogues in all 44 languages, twelve or more in each; installs like an app and opens offline",
       "Progress as ability, level by level; no streaks, no points"
     ]
+  },
+  {
+    "slug": "SleightOfHand",
+    "kind": "practice",
+    "dir": "SleightOfHand",
+    "title": "Sleight of Hand",
+    "emoji": "🎩",
+    "hue": 35,
+    "tagline": "Ten arts of the hands — juggling, magic, cardistry, kendama, yo-yo — trained stage by stage, with their history and lore.",
+    "badges": [
+      "PWA",
+      "offline",
+      "Drive sync",
+      "AI cowork"
+    ],
+    "features": [
+      "A stage-by-stage training ladder for each of ten arts, with checkable drills and tips",
+      "A practice timer and log: best runs, notes, a day streak and a weekly goal",
+      "History, legends, masters, glossary and kit for every art; legends are labelled as legends",
+      "The Archive: four thousand years of sleight of hand on one timeline",
+      "An AI practice plan from your AI runner, reviewed before it is shown"
+    ]
   }
 ]
